@@ -1,0 +1,6 @@
+# Normalize line endings across platforms; keep binaries intact.
+* text=auto eol=lf
+*.pt   binary
+*.mat  binary
+*.onnx binary
+*.slx  binary
