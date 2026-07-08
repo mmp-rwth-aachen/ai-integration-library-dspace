@@ -9,7 +9,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Currently in early stage with documentation and research materials in `/docs`
 
 **Key Documentation**:
-- `LiLI_Paper_Preprint_EAAI.pdf` — Research paper on LiLI (foundational research)
 - `Flyer MMP_dSPACE_Korea_Conference_2026_A4.pdf` — Conference presentation materials
 
 ## Development Setup
