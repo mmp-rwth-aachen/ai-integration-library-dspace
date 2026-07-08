@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pytorch2simulink: reliable conversion of PyTorch models to embeddable Simulink C code"
+abstract: >-
+  A methodology and toolset for converting trained PyTorch sequence models into Simulink models
+  that Embedded Coder generates as library-free, generic C for real-time embedded deployment.
+  It selects the MATLAB import route (importNetworkFromPyTorch vs importNetworkFromONNX) by
+  numerical validation against a reference output, and provides per-family rebuild templates for
+  networks that import faithfully but cannot code-generate (auto-generated ATEN/custom layers,
+  GRU HasStateInputs=true, custom transformer encoders).
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Pranavshah0907/pytorch2simulink"   # TODO: confirm final URL before release
+# doi: 10.5281/zenodo.XXXXXXX                                            # filled in by Zenodo on first release
+authors:
+  - family-names: Shah
+    given-names: Pranav
+    affiliation: "MMP, RWTH Aachen University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"                     # TODO: add ORCID
+  # TODO: add co-authors before publishing (e.g. collaborators on the RWTH x Korea "SCX" project).
+  #       Authorship credit is a decision for the project team, not to be assigned automatically.
+keywords:
+  - PyTorch
+  - Simulink
+  - Embedded Coder
+  - code generation
+  - deep learning deployment
+  - real-time
+  - dSPACE
+  - ONNX
+  - MATLAB

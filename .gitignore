@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+torch-env/
+
+# --- regenerable pipeline artifacts (keep the source, not the outputs) ---
+examples/exported/          # export-contract files: regenerate with python/export.py
+out/                        # nn2simulink default output dir
+**/generated/
+
+# --- MATLAB / Simulink / codegen build outputs ---
+slprj/
+codegen/
+**/codegen_check/
+*_ert_rtw/
+*.slxc
+*.slx.autosave
+*.asv
+*.mex*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# NOTE: examples/checkpoints/*.pt ARE committed on purpose (small, deterministic, make the
+# examples self-contained for the Zenodo archive).

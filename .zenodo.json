@@ -1,0 +1,19 @@
+{
+  "title": "pytorch2simulink: reliable conversion of PyTorch models to embeddable Simulink C code",
+  "description": "A methodology and toolset for converting trained PyTorch sequence models into Simulink models that Embedded Coder generates as library-free, generic C for real-time embedded deployment. Selects the MATLAB import route by numerical validation against a reference output, and provides per-family rebuild templates for networks that import faithfully but cannot code-generate (auto-generated ATEN/custom layers, GRU HasStateInputs=true, custom transformer encoders). Includes a Claude Code skill, five data-free worked examples, and a deployability gate that generates and verifies library-free C.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Shah, Pranav",
+      "affiliation": "MMP, RWTH Aachen University"
+    }
+  ],
+  "keywords": [
+    "PyTorch", "Simulink", "Embedded Coder", "code generation",
+    "deep learning deployment", "real-time", "dSPACE", "ONNX", "MATLAB"
+  ],
+  "notes": "TODO before release: add co-authors and ORCID(s); confirm the GitHub repository URL. Trained checkpoints and measured data are not included (governed by the project data agreement); examples use synthetic random-weight networks."
+}

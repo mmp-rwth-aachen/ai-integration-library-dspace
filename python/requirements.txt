@@ -1,0 +1,11 @@
+# Python side of the pipeline -- only needed to produce the export contract
+# (TorchScript / ONNX / reference .mat) from a PyTorch checkpoint. CPU-only is sufficient.
+#
+# Verified working set (newer compatible point-releases are generally fine):
+torch==2.12.0        # install the CPU build: pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu
+onnx==1.21.0
+numpy==2.4.6
+scipy==1.17.1        # writes the reference .mat
+# optional (only if you export with dynamo=True or want to sanity-check ONNX graphs):
+# onnxruntime==1.26.0
+# onnxscript==0.7.0

@@ -1,0 +1,14 @@
+{
+  "name": "pytorch2simulink",
+  "metadata": {
+    "description": "Convert trained PyTorch sequence models into Simulink models that generate library-free, embeddable C via Embedded Coder.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pytorch-to-simulink",
+      "source": "./skill/pytorch-to-simulink",
+      "description": "Drives the two-gate PyTorch->Simulink->library-free-C procedure: validate the import numerically, then prove deployability by generating clean generic C. Includes failure-signature catalogue, per-release importer matrix, and per-family rebuild templates."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install (CPU torch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install onnx==1.21.0 numpy==2.4.6 scipy==1.17.1
+      - name: Stage-1 smoke test (no MATLAB required)
+        run: python tests/smoke_test.py
+
+# NOTE: the MATLAB stage (import routing, codegen_check) requires a licensed MATLAB R2025b U5+
+# with the deep-learning converter and coder support packages, so it is not run in CI. Reproduce
+# it locally per examples/README.md.
