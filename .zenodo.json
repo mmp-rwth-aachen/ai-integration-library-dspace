@@ -1,5 +1,5 @@
 {
-  "title": "pytorch2simulink: reliable conversion of PyTorch models to embeddable Simulink C code",
+  "title": "AI Integration Library for dSPACE: reliable conversion of PyTorch models to embeddable Simulink C code",
   "description": "A methodology and toolset for converting trained PyTorch sequence models into Simulink models that Embedded Coder generates as library-free, generic C for real-time embedded deployment. Selects the MATLAB import route by numerical validation against a reference output, and provides per-family rebuild templates for networks that import faithfully but cannot code-generate (auto-generated ATEN/custom layers, GRU HasStateInputs=true, custom transformer encoders). Includes a Claude Code skill, five data-free worked examples, and a deployability gate that generates and verifies library-free C.",
   "upload_type": "software",
   "license": "MIT",
@@ -8,12 +8,28 @@
   "creators": [
     {
       "name": "Shah, Pranav",
-      "affiliation": "MMP, RWTH Aachen University"
+      "affiliation": "Mechatronics in Mobile Propulsion, RWTH Aachen University",
+      "orcid": "0009-0007-1680-1506"
+    },
+    {
+      "name": "Winkler, Alexander",
+      "affiliation": "Mechatronics in Mobile Propulsion, RWTH Aachen University",
+      "orcid": "0000-0001-9536-7873"
+    },
+    {
+      "name": "Lindinger, Florian",
+      "affiliation": "RWTH Aachen University",
+      "orcid": "0009-0000-7851-4587"
+    },
+    {
+      "name": "Li, Li",
+      "affiliation": "Mechatronics in Mobile Propulsion, RWTH Aachen University",
+      "orcid": "0009-0006-7614-554X"
     }
   ],
   "keywords": [
     "PyTorch", "Simulink", "Embedded Coder", "code generation",
     "deep learning deployment", "real-time", "dSPACE", "ONNX", "MATLAB"
   ],
-  "notes": "TODO before release: add co-authors and ORCID(s); confirm the GitHub repository URL. Trained checkpoints and measured data are not included (governed by the project data agreement); examples use synthetic random-weight networks."
+  "notes": "Trained checkpoints and measured data are not included (governed by the project data agreement); examples use synthetic random-weight networks."
 }

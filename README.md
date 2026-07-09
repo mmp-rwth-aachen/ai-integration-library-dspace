@@ -1,10 +1,12 @@
-# pytorch2simulink — from PyTorch checkpoints to embeddable C
+# AI Integration Library for dSPACE
 
-Convert a trained **PyTorch** sequence model into a **Simulink** model that **Embedded Coder**
-turns into **library-free, generic C** — the form you can compile onto a real-time embedded
-target (dSPACE SCALEXIO, Speedgoat, bare-metal). Reliable across architecture families because
-it **chooses the import route from a numerical validation** and supplies **rebuild templates**
-for the networks that import faithfully but cannot generate code.
+**PyTorch → Simulink → library-free C for real-time embedded deployment.** This repository
+provides **`pytorch2simulink`**: a methodology and toolset that converts a trained **PyTorch**
+sequence model into a **Simulink** model that **Embedded Coder** turns into **library-free,
+generic C** — the form you can compile onto a real-time embedded target (dSPACE SCALEXIO,
+Speedgoat, bare-metal). Reliable across architecture families because it **chooses the import
+route from a numerical validation** and supplies **rebuild templates** for the networks that
+import faithfully but cannot generate code.
 
 > **The thesis, in one line:** *"It imports" is not "it deploys."* Every network we studied
 > imported to ~1e-6 of its PyTorch reference, yet **none** was deployable as imported — each hit

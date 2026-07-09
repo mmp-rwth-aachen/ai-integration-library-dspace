@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "pytorch2simulink: reliable conversion of PyTorch models to embeddable Simulink C code"
+title: "AI Integration Library for dSPACE: reliable conversion of PyTorch models to embeddable Simulink C code"
 abstract: >-
   A methodology and toolset for converting trained PyTorch sequence models into Simulink models
   that Embedded Coder generates as library-free, generic C for real-time embedded deployment.
@@ -11,15 +11,25 @@ abstract: >-
 type: software
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/Pranavshah0907/pytorch2simulink"   # TODO: confirm final URL before release
+repository-code: "https://github.com/mmp-rwth-aachen/ai-integration-library-dspace"
 # doi: 10.5281/zenodo.XXXXXXX                                            # filled in by Zenodo on first release
 authors:
   - family-names: Shah
     given-names: Pranav
-    affiliation: "MMP, RWTH Aachen University"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"                     # TODO: add ORCID
-  # TODO: add co-authors before publishing (e.g. collaborators on the RWTH x Korea "SCX" project).
-  #       Authorship credit is a decision for the project team, not to be assigned automatically.
+    affiliation: "Mechatronics in Mobile Propulsion, RWTH Aachen University"
+    orcid: "https://orcid.org/0009-0007-1680-1506"
+  - family-names: Winkler
+    given-names: Alexander
+    affiliation: "Mechatronics in Mobile Propulsion, RWTH Aachen University"
+    orcid: "https://orcid.org/0000-0001-9536-7873"
+  - family-names: Lindinger
+    given-names: Florian
+    affiliation: "RWTH Aachen University"
+    orcid: "https://orcid.org/0009-0000-7851-4587"
+  - family-names: Li
+    given-names: Li
+    affiliation: "Mechatronics in Mobile Propulsion, RWTH Aachen University"
+    orcid: "https://orcid.org/0009-0006-7614-554X"
 keywords:
   - PyTorch
   - Simulink
